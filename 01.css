@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f5f5f5;
+    padding-top: 50px;
+}
+
+.key-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.key {
+    width: 80px;
+    height: 80px;
+    background-color: #ccc;
+    border-radius: 10px;
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.key.active {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.key.wrong {
+    background-color: #f44336;
+    color: white;
+}
+
+#instruction {
+    font-size: 24px;
+}
+
+#target-key {
+    color: #2196F3;
+    font-weight: bold;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 20px;
+}
